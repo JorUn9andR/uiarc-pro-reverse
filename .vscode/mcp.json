@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "arc-kit": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/ai/mcp/server.mjs"
+      ]
+    }
+  }
+}

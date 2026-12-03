@@ -1,0 +1,14 @@
+{
+  "name": "@arc-kit/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server for arc-kit: search 380 items, read docs and source, copy files.",
+  "bin": {
+    "arc-kit-mcp": "./server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  }
+}

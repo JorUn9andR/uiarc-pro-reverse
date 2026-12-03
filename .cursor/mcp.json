@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "arc-kit": {
+      "command": "node",
+      "args": [
+        "ai/mcp/server.mjs"
+      ]
+    }
+  }
+}

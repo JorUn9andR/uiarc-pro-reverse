@@ -1,0 +1,20 @@
+arc-kit
+=======
+
+The design language, component names, documentation text and demo content in this repository follow
+Arc, published at https://uiarc.dev. Copyright in that design system and its documentation belongs to
+its authors.
+
+This repository is an independent implementation maintained by its owner. It is not affiliated with,
+endorsed by, or distributed by uiarc.dev.
+
+Registry-derived items (`src/components/arc/` entries that also appear in the public Arc registry)
+retain their upstream text and structure. Remaining items were rebuilt in this repository against
+reference renders for internal design work, and are verified with the parity harness described in
+docs/ARCHITECTURE.md.
+
+No credentials, license tokens, or protected material are included. No authentication mechanism or
+access control is bypassed anywhere in this repository.
+
+If you build on this design system commercially, obtain a license from the upstream project for
+support and updates.
